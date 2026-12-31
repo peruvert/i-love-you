@@ -252,15 +252,16 @@ $('#enterCinema').addEventListener('click', () => {
 });
 const personalVideo = $('#personalVideo');
 const filmMediaStatus = $('#filmMediaStatus');
+const videoReadyStatus = () => personalVideo.paused ? mediaReadyMessage('Video', personalVideo.duration) : '';
 $('#cinemaPoster').src = mediaManifest.cinema.poster;
 personalVideo.poster = mediaManifest.cinema.poster;
 personalVideo.addEventListener('loadstart', () => updateMediaStatus(filmMediaStatus, 'Memuat video…'));
 personalVideo.addEventListener('loadedmetadata', () => {
   mediaDebug('Video metadata loaded', { src: personalVideo.currentSrc, duration: personalVideo.duration });
-  updateMediaStatus(filmMediaStatus, mediaReadyMessage('Video', personalVideo.duration));
+  updateMediaStatus(filmMediaStatus, videoReadyStatus());
 });
-personalVideo.addEventListener('loadeddata', () => updateMediaStatus(filmMediaStatus, mediaReadyMessage('Video', personalVideo.duration)));
-personalVideo.addEventListener('canplay', () => updateMediaStatus(filmMediaStatus, mediaReadyMessage('Video', personalVideo.duration)));
+personalVideo.addEventListener('loadeddata', () => updateMediaStatus(filmMediaStatus, videoReadyStatus()));
+personalVideo.addEventListener('canplay', () => updateMediaStatus(filmMediaStatus, videoReadyStatus()));
 personalVideo.addEventListener('play', () => updateMediaStatus(filmMediaStatus, ''));
 personalVideo.addEventListener('pause', () => {
   if (personalVideo.currentTime > 0 && !personalVideo.ended) updateMediaStatus(filmMediaStatus, 'Video dijeda.');
@@ -301,6 +302,9 @@ try {
 
 const listeningAudio = $('#listeningAudio');
 const audioMediaStatus = $('#audioMediaStatus');
+const audioReadyStatus = () => listeningAudio.paused
+  ? mediaReadyMessage('Audio', listeningAudio.duration)
+  : 'Sedang diputar.';
 let playRequestId = 0;
 function formatTime(seconds) {
   if (!Number.isFinite(seconds) || seconds < 0) return '0:00';
@@ -344,7 +348,6 @@ async function toggleTrack() {
     if (!listeningAudio.getAttribute('src')) listeningAudio.src = tracks[track].audio;
     updateMediaStatus(audioMediaStatus, 'Memuat audio…');
     try {
-      listeningAudio.load();
       await listeningAudio.play();
     } catch (error) {
       if (requestId !== playRequestId || requestedTrack !== track) return;
@@ -389,12 +392,12 @@ listeningAudio.addEventListener('loadstart', () => updateMediaStatus(audioMediaS
 listeningAudio.addEventListener('loadedmetadata', () => {
   $('#trackDuration').textContent = formatTime(listeningAudio.duration);
   mediaDebug('Audio metadata loaded', { src: listeningAudio.currentSrc, duration: listeningAudio.duration });
-  updateMediaStatus(audioMediaStatus, mediaReadyMessage('Audio', listeningAudio.duration));
+  updateMediaStatus(audioMediaStatus, audioReadyStatus());
 });
-listeningAudio.addEventListener('loadeddata', () => updateMediaStatus(audioMediaStatus, mediaReadyMessage('Audio', listeningAudio.duration)));
+listeningAudio.addEventListener('loadeddata', () => updateMediaStatus(audioMediaStatus, audioReadyStatus()));
 listeningAudio.addEventListener('canplay', () => {
   $('#trackDuration').textContent = formatTime(listeningAudio.duration);
-  updateMediaStatus(audioMediaStatus, mediaReadyMessage('Audio', listeningAudio.duration));
+  updateMediaStatus(audioMediaStatus, audioReadyStatus());
 });
 listeningAudio.addEventListener('timeupdate', () => {
   const duration = listeningAudio.duration || 0;
