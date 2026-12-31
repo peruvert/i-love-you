@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900">
+  <rect width="900" height="900" fill="#29272a"/>
+  <rect x="145" y="120" width="610" height="610" rx="18" fill="#c9b99d"/>
+  <path d="M220 670V280l110-95h240l110 95v390H220z" fill="#5f6674"/>
+  <path d="M330 185v485M570 185v485M220 360h460M220 520h460" fill="none" stroke="#d7d1c1" stroke-width="12" opacity=".7"/>
+  <circle cx="450" cy="420" r="72" fill="#d8c28f"/>
+  <path d="M450 348c-38 27-58 59-58 72 0 28 24 54 58 72 34-18 58-44 58-72 0-13-20-45-58-72z" fill="#703a45"/>
+  <text x="450" y="785" text-anchor="middle" fill="#efe4d1" font-family="Georgia,serif" font-size="62" letter-spacing="2">JAPANESE DENIM</text>
+  <text x="450" y="828" text-anchor="middle" fill="#c5a874" font-family="Arial,sans-serif" font-size="22" letter-spacing="8">DANIEL CAESAR</text>
+</svg>

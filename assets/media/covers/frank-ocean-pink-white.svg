@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7d4b57"/><stop offset=".65" stop-color="#3a252b"/><stop offset="1" stop-color="#211a1d"/></linearGradient></defs>
+  <rect width="900" height="900" fill="url(#bg)"/>
+  <circle cx="450" cy="390" r="220" fill="#efddd3"/>
+  <circle cx="450" cy="390" r="198" fill="#b78391"/>
+  <path d="M270 420c105-155 255-155 360 0-85 82-275 82-360 0z" fill="#f1e8dc"/>
+  <path d="M330 414c64-72 176-72 240 0-60 48-180 48-240 0z" fill="#d8b6b9"/>
+  <text x="450" y="700" text-anchor="middle" fill="#f2e7d8" font-family="Georgia,serif" font-size="72" letter-spacing="4">PINK + WHITE</text>
+  <text x="450" y="755" text-anchor="middle" fill="#d2b889" font-family="Arial,sans-serif" font-size="24" letter-spacing="8">FRANK OCEAN</text>
+  <rect x="62" y="62" width="776" height="776" fill="none" stroke="#d1b17d" stroke-width="3"/>
+</svg>

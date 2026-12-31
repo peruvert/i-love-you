@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#211a18">
+  <title>For the Days Ahead</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,600&family=Caveat:wght@400;500;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="For the Days Ahead, kembali ke awal">
+      <span>FOR THE DAYS AHEAD</span><small>31 DECEMBER · A LITTLE EVENING IN PARIS</small>
+    </a>
+    <div class="top-actions">
+      <button class="quiet-link" id="openDirectory" type="button">the little guide</button>
+      <span class="top-divider"></span>
+      <span class="chapter-indicator" id="topChapter">01 / 13</span>
+    </div>
+  </header>
+
+  <main id="experience">
+    <section class="scene active" data-scene="0" id="arrival">
+      <div class="arrival-art">
+        <div class="night-sky"></div><div class="moon"></div>
+        <div class="city-roof roof-a"></div><div class="city-roof roof-b"></div>
+        <div class="window-glow"></div>
+        <div class="street-lamp lamp-one"><i></i><b></b></div>
+        <div class="street-lamp lamp-two"><i></i><b></b></div>
+        <div class="snow-layer"></div>
+        <div class="arrival-building">
+          <div class="awning">ÉTABLISSEMENT DES JOURS</div>
+          <div class="door-pair"><div class="door"><span class="glass"></span><span class="knob"></span></div><div class="door"><span class="glass"></span><span class="knob"></span></div></div>
+          <div class="door-step"></div>
+        </div>
+        <div class="arrival-caption">une soirée, tout simplement</div>
+      </div>
+      <div class="arrival-copy">
+        <p class="eyebrow">31 DECEMBER · JAKARTA, WITH A LITTLE PARIS IN MIND</p>
+        <h1>For the<br><em>Days Ahead.</em></h1>
+        <p class="handwritten intro-line">malam kecil, buat orang yang bikin hari-hari belakangan jadi lebih seru.</p>
+        <button class="cta" data-next>Masuk dulu, abang <span>↗</span></button>
+        <p class="tiny-note">a little place, made with you in mind</p>
+      </div>
+      <div class="arrival-stamp">BONSOIR<br><b>2027</b><br>PARIS</div>
+    </section>
+
+    <section class="scene" data-scene="1" id="welcome">
+      <div class="scene-heading">
+        <p class="eyebrow">01 · AT THE DOOR</p><h2>Eh, akhirnya<br><em>datang juga.</em></h2>
+        <p class="lead">Sini, abang. Di luar dingin. Di dalem udah lebih enak kok.</p>
+      </div>
+      <div class="reception-stage">
+        <div class="reception-wall"><div class="wall-frame">☾<small>EST. FOR TONIGHT</small></div><div class="sconce"></div></div>
+        <div class="reception-desk"><div class="desk-top"></div><div class="desk-front"><span>LES JOURS</span></div><div class="guestbook"><small>GUEST BOOK</small><strong>For Igo</strong><i>✦</i></div><div class="vase">✿</div></div>
+        <div class="attendant"><div class="attendant-head"></div><div class="attendant-body"></div><div class="speech">“Welcome, abang. Aku siapin tempat yang nyaman buat kamu.”</div></div>
+      </div>
+      <div class="choice-panel">
+        <p class="eyebrow">RECEPTION · PICK YOUR REPLY</p>
+        <div class="choices" id="welcomeChoices">
+          <button class="choice" data-reply="Hehe, makasih. Tempatnya cantik juga.">“Hehe, makasih. Tempatnya cantik juga.”</button>
+          <button class="choice" data-reply="Aku penasaran, malam ini ada apa aja?">“Aku penasaran, malam ini ada apa aja?”</button>
+        </div>
+        <p class="response handwritten" id="welcomeResponse">pilih aja, nanti aku anterin.</p>
+      </div>
+    </section>
+
+    <section class="scene" data-scene="2" id="archive">
+      <div class="scene-heading centered">
+        <p class="eyebrow">02 · THE ARCHIVE</p><h2>Some things<br><em>are worth keeping.</em></h2>
+        <p class="lead">Aku simpen beberapa halaman kecil di sini. Buka pelan-pelan, ya.</p>
+      </div>
+      <div class="book-wrap">
+        <div class="book" id="scrapbook" aria-label="Scrapbook dua spread">
+          <div class="book-cover" id="bookCover"><div class="cover-decoration">✳</div><small>A SMALL COLLECTION</small><strong>Little<br>Things</strong><em>for Igo</em><span>VOL. 01 · 2027</span></div>
+          <div class="spread" id="spread">
+            <img class="spread-photo" id="spreadPhoto" src="assets/media/scrapbook-01.png" alt="Foto scrapbook spread pertama">
+          </div>
+        </div>
+        <div class="book-controls"><button class="round-control" id="bookPrev" aria-label="Halaman sebelumnya">‹</button><span id="bookStatus">COVER · 0 / 2</span><button class="round-control" id="bookNext" aria-label="Buka atau balik halaman">›</button></div>
+        <p class="book-hint handwritten">tap halaman atau tombolnya buat buka buku</p>
+      </div>
+      <div class="scene-footnote">THE ARCHIVE · TWO LITTLE SPREADS</div>
+    </section>
+
+    <section class="scene" data-scene="3" id="cinema">
+      <div class="scene-heading">
+        <p class="eyebrow">03 · THE PRIVATE CINEMA</p><h2>One little film<br><em>for tonight.</em></h2>
+        <p class="lead">Sebelum masuk, mampir loket dulu. Masa nonton gak bawa tiket?</p>
+      </div>
+      <div class="cinema-counter-stage" id="ticketStage">
+        <div class="marquee">LE CINÉMA · ONE NIGHT ONLY · LE CINÉMA · ONE NIGHT ONLY ·</div>
+        <div class="counter-window"><div class="counter-sign">TICKETS <small>OPEN TONIGHT</small></div><div class="ticket-attendant"><div class="head"></div><div class="body"></div></div><div class="counter-shelf"><div class="popcorn">▥<small>POPCORN</small></div><div class="drink">◒<small>DRINKS</small></div></div><div class="counter-base"></div></div>
+        <div class="ticket-machine"><span>ADMIT ONE</span><b>✦</b></div>
+        <figure class="cinema-movie-poster">
+          <img src="assets/media/cinema-cover.png" alt="Poster landscape film Our Moments">
+          <figcaption>OUR MOMENTS · TONIGHT'S SCREENING</figcaption>
+        </figure>
+      </div>
+      <div class="cinema-action" id="ticketAction">
+        <p class="handwritten">“Mau tiketnya satu? Pilih yang ini ya.”</p>
+        <button class="ticket-button" id="getTicket">Ambil tiket <span>✦</span></button>
+      </div>
+      <div class="issued-ticket hidden" id="issuedTicket"><div><small>LE CINÉMA · ADMIT ONE</small><strong>ONE LITTLE FILM</strong><span>ESGOE GRIMERN · SEAT 07</span></div><b>✦</b></div>
+      <div class="concession hidden" id="concession">
+        <div class="concession-heading"><p class="eyebrow">THE LITTLE CONCESSION STAND</p><h3>Before the film,<br><em>something to snack on?</em></h3><p>pilih yang mau dibawa masuk. nanti aku siapin di tray abang.</p></div>
+        <div class="snack-counter">
+          <div class="snack-clerk"><div class="clerk-head"></div><div class="clerk-body"></div><div class="clerk-speech">“Mau popcorn yang mana, bang?”</div></div>
+          <div class="snack-options" id="snackOptions"></div>
+          <div class="snack-tray-wrap"><span class="tray-label">YOUR LITTLE TRAY</span><div class="snack-tray" id="snackTray"><p>tray-nya masih kosong. pilih snack dulu ya.</p></div></div>
+        </div>
+      </div>
+      <div class="cinema-entry hidden" id="cinemaEntry"><p>Oke, semuanya udah siap. Yuk masuk, filmnya udah mau mulai.</p><button class="text-action" id="enterCinema">Masuk ke studio <span>↗</span></button></div>
+      <div class="auditorium hidden" id="auditorium">
+        <div class="curtain curtain-left"></div><div class="curtain curtain-right"></div>
+        <div class="spotlight"></div>
+        <div class="screen-frame">
+          <div class="screen" id="filmScreen">
+            <div class="screen-placeholder"><span>NOW SHOWING</span><strong>Our<br>Moments</strong><small>private screening</small></div>
+            <video id="personalVideo" src="assets/media/cinema-film.mp4" poster="assets/media/cinema-cover.png" controls playsinline preload="metadata"></video>
+          </div>
+        </div>
+        <div class="auditorium-seats" aria-hidden="true">
+          <div class="seat-row row-back"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="seat-row row-middle"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="seat-row row-front"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+        <p class="handwritten auditorium-note">enjoy the show, abang.</p>
+      </div>
+    </section>
+
+    <section class="scene" data-scene="4" id="intermission">
+      <div class="intermission-art"><div class="lamp-glow"></div><div class="velvet-chair"></div><div class="side-table"><span>☕</span></div></div>
+      <div class="intermission-copy"><p class="eyebrow">04 · INTERMISSION</p><h2>Take a little<br><em>breather.</em></h2><p class="lead">Filmnya selesai. Jangan buru-buru, masih ada beberapa hal kecil yang mau aku tunjukin.</p><div class="dialogue-card"><span>✦ A LITTLE NOTE</span><p>“Semoga kamu nyaman sejauh ini. Aku bikinnya sambil mikir, kira-kira apa yang bakal bikin kamu senyum.”</p></div><button class="cta" data-next>Lanjut jalan-jalan <span>↗</span></button></div>
+    </section>
+
+    <section class="scene" data-scene="5" id="listening">
+      <div class="scene-heading centered"><p class="eyebrow">05 · THE LISTENING ROOM</p><h2>Let's put something<br><em>on repeat.</em></h2><p class="lead">Ruangan kecil buat lagu-lagu yang enak didengerin agak lama.</p></div>
+      <div class="listening-room">
+        <div class="record-cabinet">
+          <div class="record-player"><div class="vinyl" id="vinyl"><img id="vinylCover" src="assets/media/covers/leehi-only.svg" alt="Cover LeeHi - ONLY"><div class="vinyl-label">F.D.A.<br>2027</div></div><div class="tonearm"></div></div>
+          <div class="cabinet-label">THE LISTENING ROOM</div>
+        </div>
+        <div class="now-playing">
+          <img class="album-placeholder" id="trackCover" src="assets/media/covers/leehi-only.svg" alt="Cover LeeHi - ONLY">
+          <div class="track-info">
+            <small id="trackPosition">NOW PLAYING · 01 / 03</small>
+            <h3 id="trackTitle">ONLY</h3>
+            <p id="trackArtist">LeeHi</p>
+            <div class="track-progress" id="trackProgressBar"><span id="trackProgress"></span></div>
+            <div class="track-time"><span id="trackCurrentTime">0:00</span><span id="trackDuration">0:00</span></div>
+            <div class="player-controls"><button id="prevTrack" aria-label="Lagu sebelumnya">↶</button><button id="playTrack" class="play-button" aria-label="Play">▶</button><button id="nextTrack" aria-label="Lagu selanjutnya">↷</button></div>
+            <div class="track-list" id="trackList" aria-label="Daftar lagu">
+              <button class="track-item active" type="button" data-track="0"><span>01</span><strong>ONLY</strong><small>LeeHi</small></button>
+              <button class="track-item" type="button" data-track="1"><span>02</span><strong>Pink + White</strong><small>Frank Ocean</small></button>
+              <button class="track-item" type="button" data-track="2"><span>03</span><strong>Japanese Denim</strong><small>Daniel Caesar</small></button>
+            </div>
+            <p class="music-note handwritten">putar kalau kamu mau, santai aja.</p>
+          </div>
+        </div>
+        <audio id="listeningAudio" preload="none"></audio>
+      </div>
+      <p class="scene-footnote">SIDE A · SIDE B · NO RUSH</p>
+    </section>
+
+ 
+    <section class="scene" data-scene="6" id="promenade">
+      <div class="promenade-backdrop">
+        <div class="promenade-moon"></div><div class="promenade-lamp lamp-a"></div><div class="promenade-lamp lamp-b"></div>
+        <div class="promenade-buildings"><i></i><i></i><i></i><i></i></div>
+        <div class="promenade-river"></div><div class="promenade-snow"></div>
+      </div>
+      <div class="promenade-content">
+        <p class="eyebrow">06 · A WALK BEFORE DINNER</p>
+        <h2>Let's take<br><em>the long way.</em></h2>
+        <p class="lead">Udara malamnya enak. Lampu-lampu kota juga lagi cantik. Kita jalan sebentar, ya?</p>
+        <div class="walk-postcard"><span>PARIS · 23:18</span><strong>just one more little walk</strong><small>somewhere between here and midnight</small></div>
+        <div class="walk-location-caption" id="walkCaption">PARIS AT NIGHT · MULAI DARI SUDUT JALAN</div>
+        <div class="chat-thread" id="walkChat" aria-live="polite"></div>
+        <button class="cta hidden" id="walkContinue">Lanjut, cari tempat makan <span>↗</span></button>
+      </div>
+    </section>
+ 
+    <section class="scene" data-scene="7" id="dining">
+      <div class="scene-heading centered"><p class="eyebrow">07 · THE DINING ROOM</p><h2>A table for two.<br><em>Just for tonight.</em></h2><p class="lead">Abang duduk dulu. Nanti aku pesenin sesuatu yang enak.</p></div>
+      <div class="dining-scene">
+        <div class="dining-window"><div class="window-city">✦　✧　✦<br>PARIS AT NIGHT</div></div><div class="chandelier">✧</div>
+        <div class="dining-table"><div class="table-cloth"></div><div class="place-setting setting-one"><span class="plate"></span><span class="fork">♜</span></div><div class="place-setting setting-two"><span class="plate"></span><span class="fork">♜</span></div><div class="candle">♨</div><div class="flowers">✿</div></div>
+        <div class="waiter"><div class="waiter-head"></div><div class="waiter-body"></div><div class="waiter-tray">✧</div></div>
+      </div>
+      <div class="menu-area">
+        <div class="menu-intro"><p class="eyebrow">TONIGHT'S MENU</p><h3>What sounds<br><em>good to you?</em></h3><p>pilih satu dari tiap bagian. aku catetin.</p></div>
+        <div class="menu-tabs" role="tablist"><button class="menu-tab active" data-menu="starter">Starter</button><button class="menu-tab" data-menu="main">Main course</button><button class="menu-tab" data-menu="drink">Drinks</button><button class="menu-tab" data-menu="dessert">Dessert</button></div>
+        <div class="menu-items" id="menuItems"></div>
+        <div class="dinner-table-service">
+          <div class="service-note"><span class="handwritten">“Sebentar ya, abang. Aku siapin mejanya.”</span><small>YOUR TABLE · AS THE ORDER ARRIVES</small></div>
+          <div class="served-table" id="servedTable">
+            <div class="served-plate plate-main"><span class="served-dish" id="servedStarter"></span><small>STARTER</small></div>
+            <div class="served-plate plate-center"><span class="served-dish" id="servedMain"></span><small>MAIN</small></div>
+            <div class="served-glass" id="servedDrink"><span>DRINK</span></div>
+            <div class="served-dessert" id="servedDessert"><span>DESSERT</span></div>
+            <div class="table-candle"></div>
+          </div>
+        </div>
+        <div class="order-slip"><div><small>YOUR LITTLE ORDER</small><strong id="orderSummary">Belum pilih apa-apa</strong></div><button id="confirmOrder" class="text-action">Selesai pilih <span>↗</span></button></div>
+        <div class="served-message hidden" id="servedMessage"><span class="handwritten">Voilà!</span><p>Pesanan abang udah siap. Selamat makan ya. Jangan lupa nikmatin malamnya.</p></div>
+      </div>
+    </section>
+
+    <section class="scene" data-scene="8" id="gifts">
+      <div class="atelier-shell" id="giftShelf">
+        <div class="atelier-heading">
+          <div>
+            <p class="eyebrow">08 · THE GIFT ATELIER</p>
+            <h2>A few little<br><em>things for you.</em></h2>
+          </div>
+          <p class="lead">Gak besar-besar amat. Cuma ada beberapa hal yang pengin aku kasih. Pilih satu, abang.</p>
+        </div>
+
+        <div class="gift-atelier">
+          <div class="atelier-lamp lamp-left"><span></span></div>
+          <div class="atelier-lamp lamp-right"><span></span></div>
+          <div class="atelier-window" aria-hidden="true"><i></i><b></b></div>
+
+          <div class="gift-shelf" role="list" aria-label="Pilihan hadiah">
+            <button class="gift gift-one" data-gift="1" role="listitem" aria-label="Buka hadiah OPEN ME">
+              <span class="gift-ribbon ribbon-v"></span><span class="gift-ribbon ribbon-h"></span>
+              <span class="gift-bow">✦</span>
+              <small>GIFT 01</small><strong>OPEN ME</strong>
+            </button>
+            <button class="gift gift-two" data-gift="2" role="listitem" aria-label="Buka hadiah FOR IGO">
+              <span class="gift-ribbon ribbon-v"></span><span class="gift-ribbon ribbon-h"></span>
+              <span class="gift-bow">❀</span>
+              <small>GIFT 02</small><strong>FOR IGO</strong>
+            </button>
+            <button class="gift gift-three" data-gift="3" role="listitem" aria-label="Buka hadiah A LITTLE CHOCOLATE">
+              <span class="gift-ribbon ribbon-v"></span><span class="gift-ribbon ribbon-h"></span>
+              <span class="gift-bow">♡</span>
+              <small>GIFT 03</small><strong>A LITTLE CHOCOLATE</strong>
+            </button>
+          </div>
+
+          <div class="shelf-table">
+            <span class="table-candle">✦</span>
+            <p class="handwritten">semuanya dikemas khusus malam ini.</p>
+            <div class="shelf-progress" id="giftProgress">0 / 3 little gifts opened</div>
+          </div>
+        </div>
+        <div class="gift-completion hidden" id="giftCompletion" aria-hidden="true">
+          <div class="completion-seal">✓</div>
+          <p class="eyebrow">THE ATELIER IS COMPLETE</p>
+          <h3>Semua hadiah sudah dibuka.</h3>
+          <p>Ada satu ruangan kecil lagi sebelum malamnya lanjut.</p>
+          <button class="cta" id="enterCollection" type="button">Masuk ke little collection <span>↗</span></button>
+        </div>
+      </div>
+
+      <div class="gift-view gift-view-muse hidden" id="giftView1" aria-hidden="true">
+        <button class="gift-back" type="button" data-close-gift><span>←</span> Kembali ke gift shelf</button>
+        <div class="muse-stage">
+          <div class="muse-gallery-wall" aria-hidden="true">
+            <span class="wall-sconce sconce-left"></span><span class="wall-sconce sconce-right"></span>
+            <span class="gallery-shadow"></span>
+          </div>
+          <div class="muse-unwrapping" id="museUnwrapping" aria-label="Sedang membuka hadiah muse">
+            <div class="muse-box-lid"><i></i></div>
+            <div class="muse-box">
+              <span class="muse-ribbon-v"></span><span class="muse-ribbon-h"></span>
+              <span class="muse-bow">✦</span>
+              <div class="muse-tissue tissue-one"></div><div class="muse-tissue tissue-two"></div>
+            </div>
+          </div>
+          <figure class="muse-artwork" id="museArtwork">
+            <div class="pressed-botanical botanical-left">❧</div>
+            <div class="pressed-botanical botanical-right">✿</div>
+            <div class="art-note">for the nights<br>you remember</div>
+            <div class="museum-frame">
+              <img id="museImage" alt="Ilustrasi muse untuk hadiah pertama" />
+              <div class="artwork-label"><span>THE MUSE</span><small>un petit souvenir · 01</small></div>
+            </div>
+          </figure>
+        </div>
+        <div class="muse-caption"><p class="eyebrow">GIFT 01 · OPEN ME</p><p>untuk muse yang bikin hari-hari belakangan terasa lebih hidup.</p></div>
+        <button class="gift-next hidden" type="button" data-next-gift="2">Lanjut ke Gift 02 <span>↗</span></button>
+      </div>
+
+      <div class="gift-view gift-view-bouquet hidden" id="giftView2" aria-hidden="true">
+        <button class="gift-back" type="button" data-close-gift><span>←</span> Kembali ke gift shelf</button>
+        <div class="bouquet-stage">
+          <div class="bouquet-room" aria-hidden="true">
+            <span class="bouquet-sconce"></span><span class="bouquet-curtain curtain-left"></span><span class="bouquet-curtain curtain-right"></span>
+          </div>
+          <div class="giving-hands" aria-hidden="true">
+            <div class="hand hand-left"></div><div class="hand hand-right"></div>
+            <div class="sleeve sleeve-left"></div><div class="sleeve sleeve-right"></div>
+          </div>
+          <div class="bouquet-reveal" id="bouquetReveal">
+            <div class="bouquet-wrapping wrapping-left"></div>
+            <div class="bouquet-wrapping wrapping-right"></div>
+            <div class="flower-bucket-art"><img id="bouquetImage" alt="Buket bunga dalam bucket untuk hadiah kedua" /></div>
+            <div class="bouquet-ribbon"></div>
+            <div class="bouquet-tag"><small>FOR IGO</small><span>kabar baik<br>buat kamu</span></div>
+          </div>
+        </div>
+        <div class="bouquet-caption"><p class="eyebrow">GIFT 02 · FOR IGO</p><p>kalau bunga bisa dianter langsung, ini hasilnya. pelan-pelan, buat kamu.</p></div>
+        <button class="gift-next hidden" type="button" data-next-gift="3">Lanjut ke Gift 03 <span>↗</span></button>
+      </div>
+
+      <div class="gift-view gift-view-chocolate hidden" id="giftView3" aria-hidden="true">
+        <button class="gift-back" type="button" data-close-gift><span>←</span> Kembali ke gift shelf</button>
+        <div class="chocolate-stage">
+          <div class="chocolate-room-glow" aria-hidden="true"></div>
+          <div class="chocolate-box closed" id="chocolateBox">
+            <button class="chocolate-open-button" id="openChocolate" type="button" aria-label="Buka kotak cokelat">
+              <span class="chocolate-ribbon-v"></span><span class="chocolate-ribbon-h"></span><span class="chocolate-bow">✦</span>
+              <strong>A LITTLE CHOCOLATE</strong><small>FOR IGO · OPEN</small>
+            </button>
+          </div>
+          <figure class="chocolate-artwork" id="chocolateArtwork">
+            <img id="giftChocolateImage" alt="Artwork kotak cokelat yang diberikan dengan tangan" />
+            <figcaption><small>GIFT 03 · A LITTLE CHOCOLATE</small><span>diberi pas malamnya lagi manis-manisnya.</span></figcaption>
+          </figure>
+        </div>
+        <button class="gift-next gift-next-complete hidden" type="button" id="giftCompleteButton">Lihat hasilnya <span>✓</span></button>
+      </div>
+    </section>
+
+    <section class="scene" data-scene="9" id="collection">
+      <div class="collection-room">
+        <div class="collection-heading"><p class="eyebrow">09 · THE LITTLE COLLECTION</p><h2>A drawer of<br><em>little things.</em></h2><p class="lead">Ruangan kecil ini buat voucher dan keepsakes yang bisa kamu ambil pelan-pelan.</p></div>
+        <div class="keepsake-cabinet">
+          <div class="cabinet-shelf">
+            <div class="framed-keepsake"><img src="assets/media/scrapbook-01.png" alt="Preview scrapbook"><span>KEPT MOMENT</span></div>
+            <div class="cabinet-lamp"><i></i></div>
+            <div class="little-box"><b>♡</b><small>for later</small></div>
+          </div>
+          <div class="voucher-drawer">
+            <p class="drawer-label">LITTLE VOUCHERS · TAP TO OPEN</p>
+            <div class="voucher-grid" id="voucherGrid">
+              <button class="voucher-card voucher-hug" data-voucher="hug"><span>01</span><strong>A Little Hug</strong><small>one warm hug, anytime</small></button>
+              <button class="voucher-card voucher-movie" data-voucher="movie"><span>02</span><strong>Your Movie Pick</strong><small>your choice of film</small></button>
+              <button class="voucher-card voucher-dessert" data-voucher="dessert"><span>03</span><strong>One Dessert</strong><small>of your choice</small></button>
+              <button class="voucher-card voucher-song" data-voucher="song"><span>04</span><strong>A Song Tonight</strong><small>one song, just for you</small></button>
+              <button class="voucher-card voucher-walk" data-voucher="walk"><span>05</span><strong>Little Walk</strong><small>together, under the lights</small></button>
+              <button class="voucher-card voucher-treat" data-voucher="treat"><span>06</span><strong>One Special Treat</strong><small>you get to decide</small></button>
+            </div>
+          </div>
+        </div>
+        <div class="keepsake-downloads">
+          <p class="eyebrow">DOWNLOADABLE KEEPSAKES</p>
+          <div class="download-grid">
+            <a class="download-card" href="assets/media/scrapbook-01.png" download><img src="assets/media/scrapbook-01.png" alt="Foto scrapbook satu"><span><strong>Scrapbook 01</strong><small>PNG photo · download</small></span></a>
+            <a class="download-card" href="assets/media/scrapbook-02.png" download><img src="assets/media/scrapbook-02.png" alt="Foto scrapbook dua"><span><strong>Scrapbook 02</strong><small>PNG photo · download</small></span></a>
+          </div>
+        </div>
+      </div>
+      <div class="voucher-modal hidden" id="voucherModal" aria-hidden="true">
+        <button class="voucher-close" id="closeVoucher" type="button" aria-label="Tutup voucher">×</button>
+        <div class="voucher-full">
+          <div class="voucher-illustration" id="voucherIllustration">✦</div>
+          <p class="eyebrow" id="voucherNumber">COLLECTIBLE 01</p>
+          <h3 id="voucherTitle">A Little Hug</h3>
+          <p id="voucherDescription">One warm hug, anytime.</p>
+          <div class="voucher-stamp" id="voucherStatus">AVAILABLE</div>
+          <button class="voucher-redeem" id="redeemVoucher" type="button">Tandai sebagai redeemed</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene" data-scene="10" id="midnight">
+      <div class="midnight-view"><div class="big-window"><div class="skyline"></div><div class="firework fw-one">✹</div><div class="firework fw-two">✧</div><div class="firework fw-three">✷</div></div><div class="grand-clock"><div class="clock-face"><span class="clock-mark m12"></span><span class="clock-mark m3"></span><span class="clock-mark m6"></span><span class="clock-mark m9"></span><i class="hour-hand"></i><i class="minute-hand"></i><b></b></div><small>THE LAST HOURS OF 2026</small></div></div>
+      <div class="midnight-copy"><p class="eyebrow">10 · BEFORE MIDNIGHT</p><h2>Almost a new<br><em>beginning.</em></h2><p class="lead">Tinggal sebentar lagi. Semoga tahun depan punya banyak kejutan baik buat kamu.</p><div class="countdown" id="countdown"><div><b id="hours">00</b><small>HOURS</small></div><span>:</span><div><b id="minutes">00</b><small>MINUTES</small></div><span>:</span><div><b id="seconds">00</b><small>SECONDS</small></div></div><button class="cta" data-next>Ke halaman terakhir <span>↗</span></button></div>
+    </section>
+
+
+    <section class="scene" data-scene="11" id="fireworks">
+      <div class="fireworks-sky" id="fireworksSky">
+        <div class="firework-burst burst-one">✦</div><div class="firework-burst burst-two">✺</div><div class="firework-burst burst-three">✧</div>
+        <div class="firework-burst burst-four">✹</div><div class="firework-burst burst-five">✷</div>
+        <div class="fireworks-city"></div>
+      </div>
+      <div class="fireworks-copy">
+        <p class="eyebrow">11 · A LITTLE AFTER MIDNIGHT</p>
+        <h2>Look up,<br><em>abang.</em></h2>
+        <p class="lead">Sebentar lagi langitnya rame. Tap tombolnya buat nyalain kembang api kecil kita.</p>
+        <button class="fireworks-button" id="launchFireworks">Make a little wish ✦</button>
+        <p class="handwritten fireworks-note" id="fireworksNote">one wish for the year ahead.</p>
+        <div class="fireworks-dialogue hidden" id="fireworksDialogue">“Semoga tahun ini lebih banyak hal baik yang datang ke kamu. Dan semoga kita masih punya cerita-cerita kecil buat dibagi.”</div>
+      </div>
+    </section>
+ 
+    <section class="scene" data-scene="12" id="letter">
+      <div class="final-letter-heading"><p class="eyebrow">12 · A LETTER BEFORE THE YEAR TURNS</p><h2>Before you go,<br><em>one more thing.</em></h2></div>
+      <div class="writing-desk" id="writingDesk">
+        <div class="desk-window" aria-hidden="true"><span></span><i></i><b></b></div>
+        <div class="desk-lamp" aria-hidden="true"><i></i><span></span></div>
+        <div class="desk-candle" aria-hidden="true">♨</div>
+        <div class="fountain-pen" aria-hidden="true"><i></i><span></span></div>
+        <div class="desk-envelope" id="envelope">
+          <div class="desk-envelope-back"></div>
+          <div class="desk-letter" id="deskLetterPreview"><span>FOR IGO</span><p>ada sedikit yang mau aku bilang...</p></div>
+          <div class="desk-envelope-flap"></div>
+          <div class="desk-envelope-front"></div>
+          <button id="openLetter" type="button" aria-label="Buka surat final"><span>Wax seal · tap to open</span><b>E</b></button>
+        </div>
+        <article class="letter-paper hidden" id="letterPaper">
+          <button id="closeLetterReading" type="button" aria-label="Tutup surat">×</button>
+          <div class="letter-top">A NOTE FROM EDRICK · 31.12.2026</div>
+          <p class="handwritten salutation">hey, abang.</p>
+          <div id="letterText">
+            <p>Kayaknya lucu juga ya, kita baru kenal sebentar tapi udah ada aja hal kecil yang bikin aku pengin bikin sesuatu kayak gini.</p>
+            <p>Makasih udah hadir di penghujung tahun aku. Makasih buat obrolan, waktu, dan hal-hal sederhana yang mungkin buat kamu biasa aja, tapi ternyata nyangkut di aku.</p>
+            <p>Gak ada maksud bikin semuanya jadi serius atau minta apa-apa. Aku cuma seneng bisa kenal kamu. Kalau tahun depan kita masih bisa saling nyapa, ngobrol, ketawa, atau sekadar nemenin hari satu sama lain, I'd be happy.</p>
+            <p>Semoga 2027 baik banget sama kamu, Igo. Banyak hal baik yang datang, banyak alasan buat senyum, dan semoga kamu selalu punya tempat buat istirahat dari ramainya dunia.</p>
+          </div>
+          <p class="handwritten signoff">with a little affection,<br>Edrick ♡</p>
+          <div class="wax-seal">E</div>
+          <button class="letter-reread" id="rereadLetter" type="button">Baca ulang surat <span>↻</span></button>
+        </article>
+      </div>
+      <div class="final-footer"><span>FOR THE DAYS AHEAD</span><span>THANK YOU FOR BEING HERE.</span></div>
+    </section>
+  </main>
+
+  <footer class="journey-bar">
+    <button id="backButton" class="back-button" type="button" aria-label="Kembali">←</button>
+    <div class="journey-meta"><span id="journeyName">THE ARRIVAL</span><div class="progress-track"><span id="progressFill"></span></div></div>
+    <button id="continueButton" class="continue-button" type="button">Lanjut <span>↗</span></button>
+  </footer>
+
+  <aside class="directory hidden" id="directory">
+    <div class="directory-card">
+      <button id="closeDirectory" class="close-directory" type="button" aria-label="Tutup little guide">×</button>
+      <div class="guide-map" id="directoryMap">
+        <div class="map-fold fold-one"></div><div class="map-fold fold-two"></div>
+        <div class="map-compass" aria-hidden="true"><b>N</b><span>✧</span></div>
+        <div class="map-route" aria-hidden="true"></div>
+        <div class="map-landmark landmark-tree tree-a">♣</div><div class="map-landmark landmark-tree tree-b">♣</div>
+        <div class="map-landmark landmark-lamp lamp-a">✦</div><div class="map-landmark landmark-lamp lamp-b">✦</div>
+        <div class="map-location location-0" data-map-index="0"><span>01</span><strong>The Arrival</strong></div>
+        <div class="map-location location-2" data-map-index="2"><span>02</span><strong>The Scrapbook</strong></div>
+        <div class="map-location location-3" data-map-index="3"><span>03</span><strong>The Cinema</strong></div>
+        <div class="map-location location-7" data-map-index="7"><span>04</span><strong>The Dinner</strong></div>
+        <div class="map-location location-8" data-map-index="8"><span>05</span><strong>Gift Atelier</strong></div>
+        <div class="map-location location-9" data-map-index="9"><span>06</span><strong>The Collection</strong></div>
+        <div class="map-location location-12" data-map-index="12"><span>07</span><strong>Final Letter</strong></div>
+        <aside class="map-detail" id="directoryDetail"><span>TONIGHT’S ROUTE</span><strong>Pilih lokasi yang sudah bisa dibuka.</strong><small>Lokasi yang belum dilewati masih terkunci.</small></aside>
+        <div class="map-wax-seal">E</div>
+      </div>
+    </div>
+  </aside>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
